@@ -1,0 +1,2 @@
+Sebuah binary Linux x86_64 stripped tanpa source, tanpa simbol debug, dan tanpa file tambahan. Jalankan binary, masukkan license key yang benar, lalu binary akan menghasilkan flag secara runtime.
+

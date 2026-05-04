@@ -1,0 +1,1 @@
+We recovered a legacy offline license agent from a decommissioned CakrawalaWorks workstation. The backend is gone, but the local agent can still validate emergency recovery entitlements. Recover the entitlement token.

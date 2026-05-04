@@ -1,0 +1,3 @@
+Portal aktivasi offline milik CloudWave Systems terlihat seperti halaman statis biasa, tetapi logika validasi lisensinya disembunyikan di dalam paket kiosk.pak dan modul WASM. Bongkar mekanisme validator, temukan license key yang valid, lalu buka kiosk untuk mendapatkan flag.
+
+http://188.166.254.81:332/

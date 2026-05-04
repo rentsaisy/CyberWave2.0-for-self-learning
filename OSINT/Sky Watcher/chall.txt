@@ -1,0 +1,5 @@
+Unit intelijen kita berhasil mencegat transmisi data terenkripsi yang berisi potongan citra satelit dari fasilitas strategis musuh. Berdasarkan analisis awal, lokasi ini merupakan titik transportasi vital di wilayah paling barat.
+
+Tugas Anda: Identifikasi nama resmi instalasi tersebut untuk penetapan target koordinat lebih lanjut.
+
+Format Flag: CW2026{Nama_Lengkap_Bandara}

@@ -1,0 +1,1 @@
+Sebuah workstation finance diduga menjadi korban phishing invoice. Dari file PCAP yang diberikan, lakukan investigasi network forensics untuk menelusuri akses phishing, kredensial yang bocor, file mencurigakan, komunikasi C2, dan indikasi DNS exfiltration. Flag final tidak muncul langsung sebagai plaintext. Rekonstruksi data dari traffic DNS untuk mendapatkannya.

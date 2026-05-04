@@ -1,0 +1,3 @@
+Only one capture survived. The attacker did not use a single tunnel. The truth was fragmented, reordered, corrupted, spoken through noise, echoed through odd packets, and buried beneath metadata.
+
+Find the real flag.

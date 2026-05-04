@@ -1,0 +1,4 @@
+Budi mau liburan ke pantai, temannya memberikan sebuah foto pantai
+tugas kamu temukan nama pantai
+
+Flag yang bener: CW2026{Pantai_Panggung}
